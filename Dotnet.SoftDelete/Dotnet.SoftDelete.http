@@ -1,0 +1,6 @@
+@Dotnet.SoftDelete_HostAddress = http://localhost:5229
+
+GET {{Dotnet.SoftDelete_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
